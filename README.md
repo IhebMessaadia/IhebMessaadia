@@ -19,6 +19,7 @@
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WinForms](https://img.shields.io/badge/WinForms-0078D4?style=flat-square&logo=windows&logoColor=white)
@@ -37,3 +38,4 @@
 | [**Wildfire Susceptibility Mapping**](https://github.com/IhebMessaadia/WildFireGIS) | Web-based GIS decision support system that maps wildfire risk in Bursa, Türkiye from satellite and terrain data, after the July 2025 fire | Python, scikit-learn (Random Forest), GeoPandas, Rasterio, Flask |
 | [**Employee Management System**](https://github.com/IhebMessaadia/employee-management-system) | Desktop app with login/registration, a dashboard of active/inactive employee counts, employee CRUD and salary management | C#, WinForms, SQL Server |
 | [**Admin & User Portal**](https://github.com/IhebMessaadia/admin-user-portal) | Web portal where admins register, update and delete users and post announcements and messages | PHP, MySQL, HTML, CSS, JS |
+| [**E-commerce Basket**](https://github.com/IhebMessaadia/ecommerce-basket) | Console shopping basket showing OOP design: interfaces, inheritance and polymorphism | Java |
