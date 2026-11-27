@@ -25,6 +25,7 @@
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 **Web**
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -56,6 +57,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Leave Management Platform**](https://github.com/IhebMessaadia/leave-management-platform) | Full-stack HR app with two-step leave approvals, automatic leave balances, JWT auth and email notifications | Flask, SQL Server, Angular, TypeScript |
 | [**Arcade Oval Race Game**](https://github.com/IhebMessaadia/oval-race-game) | 3D lane-dodging racing game with a [playable Windows build](https://github.com/IhebMessaadia/oval-race-game/releases/latest) | Unity 6, C# |
 | [**Employee Management System**](https://github.com/IhebMessaadia/employee-management-system) | Desktop app with a dashboard, employee CRUD and salary management | C#, WinForms, SQL Server |
 | [**Income & Expenses Tracker**](https://github.com/IhebMessaadia/income-expenses-tracker) | Personal finance desktop app with daily, monthly and yearly totals | C#, WinForms, SQL Server |
