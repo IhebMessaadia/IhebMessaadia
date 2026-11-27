@@ -9,11 +9,16 @@
 ### About me
 
 - 🎓 Studying Computer Engineering at Karabük University, Türkiye
-- 🛠️ I build CRUD applications end to end: UI, business logic and the SQL behind it
+- 🛠️ I build applications end to end: UI, business logic and the SQL behind it
+- 🌍 Interested in machine learning and GIS
 - 📫 Reach me through GitHub
 
 ### Tech stack
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WinForms](https://img.shields.io/badge/WinForms-0078D4?style=flat-square&logo=windows&logoColor=white)
@@ -29,5 +34,6 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Wildfire Susceptibility Mapping**](https://github.com/IhebMessaadia/WildFireGIS) | Web-based GIS decision support system that maps wildfire risk in Bursa, Türkiye from satellite and terrain data, after the July 2025 fire | Python, scikit-learn (Random Forest), GeoPandas, Rasterio, Flask |
 | [**Employee Management System**](https://github.com/IhebMessaadia/employee-management-system) | Desktop app with login/registration, a dashboard of active/inactive employee counts, employee CRUD and salary management | C#, WinForms, SQL Server |
 | [**Admin & User Portal**](https://github.com/IhebMessaadia/admin-user-portal) | Web portal where admins register, update and delete users and post announcements and messages | PHP, MySQL, HTML, CSS, JS |
