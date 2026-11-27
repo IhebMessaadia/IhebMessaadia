@@ -51,7 +51,7 @@
 |---|---|---|
 | [**NeuroScreen**](https://github.com/IhebMessaadia/NeuroScreenEmotionRecognition) | Senior project: emotion and stress recognition that fuses face video, EEG, ECG and GSR. The video branch reaches 73.6% accuracy on CREMA-D | PyTorch, DINOv2, CLIP, scikit-learn, OpenCV |
 | [**Wildfire Susceptibility Mapping**](https://github.com/IhebMessaadia/WildFireGIS) | Web-based GIS decision support system that maps wildfire risk in Bursa, Türkiye from satellite and terrain data | Python, Random Forest, GeoPandas, Rasterio, Flask |
-| [**Passport Data Extractor**](https://github.com/IhebMessaadia/PassportDataExtractor) | Extracts 16 passport fields (Arabic and English) into structured JSON using multimodal OCR | React, TypeScript, Gemini API |
+| [**Passport Data Extractor**](https://github.com/IhebMessaadia/PassportDataExtractor) | Extracts 16 fields from passports of any country into structured JSON using multimodal OCR, including native scripts like Arabic | React, TypeScript, Gemini API |
 
 #### 💻 Applications & games
 
