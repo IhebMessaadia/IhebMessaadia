@@ -49,17 +49,17 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**NeuroScreen**](https://github.com/IhebMessaadia/neuroscreen-emotion-recognition) | Senior project: emotion and stress recognition that fuses face video, EEG, ECG and GSR. The video branch reaches 73.6% accuracy on CREMA-D | PyTorch, DINOv2, CLIP, scikit-learn, OpenCV |
+| [**NeuroScreen**](https://github.com/IhebMessaadia/NeuroScreenEmotionRecognition) | Senior project: emotion and stress recognition that fuses face video, EEG, ECG and GSR. The video branch reaches 73.6% accuracy on CREMA-D | PyTorch, DINOv2, CLIP, scikit-learn, OpenCV |
 | [**Wildfire Susceptibility Mapping**](https://github.com/IhebMessaadia/WildFireGIS) | Web-based GIS decision support system that maps wildfire risk in Bursa, Türkiye from satellite and terrain data | Python, Random Forest, GeoPandas, Rasterio, Flask |
-| [**Passport Data Extractor**](https://github.com/IhebMessaadia/passport-data-extractor) | Extracts 16 passport fields (Arabic and English) into structured JSON using multimodal OCR | React, TypeScript, Gemini API |
+| [**Passport Data Extractor**](https://github.com/IhebMessaadia/PassportDataExtractor) | Extracts 16 passport fields (Arabic and English) into structured JSON using multimodal OCR | React, TypeScript, Gemini API |
 
 #### 💻 Applications & games
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Leave Management Platform**](https://github.com/IhebMessaadia/leave-management-platform) | Full-stack HR app with two-step leave approvals, automatic leave balances, JWT auth and email notifications | Flask, SQL Server, Angular, TypeScript |
-| [**Arcade Oval Race Game**](https://github.com/IhebMessaadia/oval-race-game) | 3D lane-dodging racing game with a [playable Windows build](https://github.com/IhebMessaadia/oval-race-game/releases/latest) | Unity 6, C# |
-| [**Employee Management System**](https://github.com/IhebMessaadia/employee-management-system) | Desktop app with a dashboard, employee CRUD and salary management | C#, WinForms, SQL Server |
-| [**Income & Expenses Tracker**](https://github.com/IhebMessaadia/income-expenses-tracker) | Personal finance desktop app with daily, monthly and yearly totals | C#, WinForms, SQL Server |
-| [**Admin & User Portal**](https://github.com/IhebMessaadia/admin-user-portal) | Web portal for managing users, announcements and messages | PHP, MySQL, HTML, CSS, JS |
-| [**E-commerce Basket**](https://github.com/IhebMessaadia/ecommerce-basket) | Console shopping basket showing OOP design | Java |
+| [**Leave Management Platform**](https://github.com/IhebMessaadia/LeaveManagementPlatform) | Full-stack HR app with two-step leave approvals, automatic leave balances, JWT auth and email notifications | Flask, SQL Server, Angular, TypeScript |
+| [**Arcade Oval Race Game**](https://github.com/IhebMessaadia/OvalRaceGame) | 3D lane-dodging racing game with a [playable Windows build](https://github.com/IhebMessaadia/OvalRaceGame/releases/latest) | Unity 6, C# |
+| [**Employee Management System**](https://github.com/IhebMessaadia/EmployeeManagementSystem) | Desktop app with a dashboard, employee CRUD and salary management | C#, WinForms, SQL Server |
+| [**Income & Expenses Tracker**](https://github.com/IhebMessaadia/IncomeExpensesTracker) | Personal finance desktop app with daily, monthly and yearly totals | C#, WinForms, SQL Server |
+| [**Admin & User Portal**](https://github.com/IhebMessaadia/AdminUserPortal) | Web portal for managing users, announcements and messages | PHP, MySQL, HTML, CSS, JS |
+| [**E-commerce Basket**](https://github.com/IhebMessaadia/EcommerceBasket) | Console shopping basket showing OOP design | Java |
